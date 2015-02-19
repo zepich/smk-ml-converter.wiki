@@ -26,7 +26,7 @@ The converter has three modes:
 * -d:                Dry mode, executes no changes on the database but works trough all the steps
 
 ## 5. Complete HowTo
-This is a complete tutorial to convert your SMK database to a normal WordPress database:
+This is a complete tutorial to convert your SMK database to a normal WordPress database. Please create a MySQL backup after every converter command.
 
 1. Install the converter
 2. Configure the converter with the configuration file. You can have multiple configuration files in the directory.
